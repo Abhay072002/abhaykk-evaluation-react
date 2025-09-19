@@ -1,0 +1,29 @@
+footer{
+    background-color:rgb(226, 238, 235) ;
+}
+.footer-parent{
+    margin-top: 100px;
+    margin-bottom: 50px;
+}
+.footer-parent .col ul{
+    list-style: none;
+}
+.footer-parent .col ul li{
+    margin: 10px 0px;
+}
+.footer-parent .col ul li a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+.footer-parent .col ul li a:hover{
+    text-decoration: underline;
+}
+.footer-logo{
+    width: 100px;
+}
+.footer-copyright{
+    font-size: 12px;
+    padding-bottom: 30px;
+    
+}
+
